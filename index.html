@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EED7DF">
+  <meta name="description" content="Um pequeno diário de viagens, amizade e memórias bonitas para guardar.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A December to Remember — Nosso diário</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preload" href="./assets/fonts/cormorant-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/calendar.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#carta">Pular para o diário</a>
+  <header class="site-header">
+    <a class="wordmark" href="#capa" aria-label="A December to Remember, voltar à capa"><img class="wordmark-flower" src="./assets/illustrations/cameo.svg" width="100" height="116" alt="" aria-hidden="true"> Our December</a>
+    <nav class="desktop-nav" aria-label="Índice do diário">
+      <a href="#carta">A carta</a><a href="#capitulos">Os capítulos</a><a href="#desejos">Pequenos planos</a><a href="#mala">Na mala</a><a href="#album">O álbum</a>
+    </nav>
+    <details class="mobile-menu">
+      <summary>Índice <span aria-hidden="true">≡</span></summary>
+      <nav aria-label="Índice do diário no celular">
+        <a href="#capa">A capa</a><a href="#carta">A carta</a><a href="#capitulos">Os capítulos</a><a href="#desejos">Pequenos planos</a><a href="#mala">Na mala</a><a href="#album">O álbum</a>
+      </nav>
+    </details>
+  </header>
+
+  <main>
+    <section class="cover-stage" id="capa" aria-labelledby="diary-title">
+      <p class="cover-side-note cover-side-note--left" aria-hidden="true">a little keepsake<br><span>for you & me</span></p>
+      <img class="stage-botanical stage-botanical--left" src="./assets/illustrations/botanical-rose.svg" width="300" height="500" alt="" aria-hidden="true">
+      <div class="book-cover" id="livro">
+        <div class="book-frame" aria-hidden="true">
+          <img class="corner corner--tl" src="./assets/illustrations/rocaille-corner.svg" width="160" height="160" alt="">
+          <img class="corner corner--tr" src="./assets/illustrations/rocaille-corner.svg" width="160" height="160" alt="">
+          <img class="corner corner--bl" src="./assets/illustrations/rocaille-corner.svg" width="160" height="160" alt="">
+          <img class="corner corner--br" src="./assets/illustrations/rocaille-corner.svg" width="160" height="160" alt="">
+        </div>
+        <div class="ribbon" aria-hidden="true"></div>
+        <img class="cover-cartouche" src="./assets/illustrations/bookplate.svg" width="560" height="640" alt="" aria-hidden="true">
+        <img class="cover-bow" src="./assets/illustrations/silk-bow.svg" width="240" height="150" alt="" aria-hidden="true">
+        <p class="eyebrow cover-eyebrow">a journal of our days together</p>
+        <h1 id="diary-title" lang="en"><span>A December</span><em>to Remember</em></h1>
+        <img class="cover-flourish" src="./assets/illustrations/rocaille-flourish.svg" width="400" height="82" alt="" aria-hidden="true">
+        <p class="cover-subtitle" lang="en">Eight days, two girls,<br> countless memories.</p>
+        <p class="cover-dates"><time datetime="2026-12-26">26.12.2026</time><span aria-hidden="true"> — </span><time datetime="2027-01-02">02.01.2027</time></p>
+        <p class="cover-place">Londrina, Paraná</p>
+        <a class="button cover-button" id="open-diary" href="#carta"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 5C8 2 3 3 2 4v15c3-2 7-1 10 1 3-2 7-3 10-1V4c-1-1-6-2-10 1Zm0 0v15"/></svg>Abrir nosso diário</a>
+        <p class="cover-dedication">Uma coleção de momentos<br>que ainda vamos viver.</p>
+      </div>
+      <img class="stage-botanical stage-botanical--right" src="./assets/illustrations/botanical-rose.svg" width="300" height="500" alt="" aria-hidden="true">
+      <p class="cover-side-note cover-side-note--right" aria-hidden="true">made with love<span>♡</span></p>
+      <p class="cover-bottom">UM PRESENTE EM FORMA DE MEMÓRIA</p>
+    </section>
+
+    <div class="diary-pages">
+    <section class="welcome paper-section" id="carta" aria-labelledby="letter-title">
+      <div class="welcome-spread content-width">
+        <div class="letter-page">
+          <p class="eyebrow">antes de tudo, um carinho</p>
+          <h2 id="letter-title" lang="en">A little letter for you</h2>
+          <div class="envelope" aria-hidden="true"><div class="envelope-lines"></div><span class="wax-seal">♡</span><span class="envelope-to">para a minha amiga</span></div>
+          <button class="text-button letter-toggle" id="letter-toggle" aria-expanded="true" aria-controls="letter-content" hidden>Abrir a carta</button>
+          <!-- Personalize a carta aqui. O texto permanece visível quando JavaScript está desativado. -->
+          <div class="letter-content" id="letter-content">
+            <p class="salutation">Querida Mari,</p>
+            <p>Preparei com muito carinho este pequeno diário de viagens e espero que você goste. É algo simples, mas farei tudo o que puder para tornar esta viagem memorável para você. Afinal, o dia em que finalmente conhecer você será, para sempre, um dos melhores da minha vida.</p>
+            <p>Entrar no novo ano ao seu lado é o maior presente que você poderia me dar. Serei eternamente grata pela sua amizade e nunca vou me cansar de te falar isso. Que venham os melhores dias das nossas vidas e as primeiras de muitas lembranças que vamos criar lado a lado!</p>
+            <p class="signature">Com carinho, Emy ♡</p>
+          </div>
+        </div>
+        <div class="countdown-page" aria-labelledby="countdown-title">
+          <img class="small-flourish" src="./assets/illustrations/rocaille-flourish.svg" width="400" height="82" alt="" aria-hidden="true" loading="lazy">
+          <p class="eyebrow">já tem um lugar no coração</p>
+          <h2 id="countdown-title" lang="en">Until we meet</h2>
+          <div class="countdown-number" id="countdown-number" aria-hidden="true">♡</div>
+          <p class="countdown-message" id="countdown-message" role="status" aria-live="polite">Uma aventura bonita está à nossa espera.</p>
+          <div class="countdown-rule" aria-hidden="true"><span>✧</span></div>
+          <p class="handwritten">O melhor ainda está por vir.</p>
+          <p class="small-copy">Entre as últimas páginas de um ano<br>e as primeiras de outro, nós duas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapters paper-section" id="capitulos" aria-labelledby="chapters-title">
+      <div class="section-heading content-width">
+        <p class="eyebrow">oito dias para colecionar</p>
+        <h2 id="chapters-title" lang="en">Our little chapters</h2>
+        <p>Pequenos passeios, grandes conversas e tudo o que acontece pelo caminho.</p>
+        <nav class="chapter-index" aria-label="Ir para um capítulo">
+          <a href="#chapter-01" aria-label="Capítulo 1, 26 de dezembro">01<span>26 dez</span></a><a href="#chapter-02" aria-label="Capítulo 2, 27 de dezembro">02<span>27 dez</span></a><a href="#chapter-03" aria-label="Capítulo 3, 28 de dezembro">03<span>28 dez</span></a><a href="#chapter-04" aria-label="Capítulo 4, 29 de dezembro">04<span>29 dez</span></a><a href="#chapter-05" aria-label="Capítulo 5, 30 de dezembro">05<span>30 dez</span></a><a href="#chapter-06" aria-label="Capítulo 6, 31 de dezembro">06<span>31 dez</span></a><a href="#chapter-07" aria-label="Capítulos 7 e 8, 1 e 2 de janeiro">07–08<span>01–02 jan</span></a>
+        </nav>
+      </div>
+      <div class="part-heading content-width"><span class="part-rule" aria-hidden="true"></span><h3 lang="en"><span>Part I</span>Exploring Londrina</h3><span class="part-rule" aria-hidden="true"></span></div>
+
+      <article class="chapter content-width" id="chapter-01" aria-labelledby="title-01">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 01</span><span aria-hidden="true"> · </span><time datetime="2026-12-26">26 de dezembro, sábado</time></p>
+          <h4 id="title-01" lang="en">Welcome to<br><em>Londrina</em></h4>
+          <p class="chapter-quote">“Um começo entre flores e novas memórias.”</p>
+          <p>Uma pequena surpresa de boas-vindas para você, além de uma calorosa recepção em família! Pensei em algo mais tranquilo para começar, para você poder descansar da viagem também: café da manhã e almoço em casa com a gente, curtindo a presença uma da outra!</p>
+          <p>À tarde, vamos ao Jardim Botânico de Londrina. Caminhar no meio do mato, siiim, fazer nossas primeiras fotos juntinhas e, depois, jantar em família, com direito a filme, brigadeiro e muitas conversas para adoçar a nossa noite!</p>
+          <p class="marginal-note">Tem uma surpresa esperando por você.</p>
+        </div>
+        <figure class="chapter-art art--garden"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-01.svg" alt="Ilustração de um jardim imaginado, com estufa, flores e caminhos entre o verde." width="640" height="520" loading="lazy"><figcaption>o começo de uma lembrança <span>ilustração</span></figcaption></figure>
+      </article>
+      <article class="chapter chapter--reverse content-width" id="chapter-02" aria-labelledby="title-02">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 02</span><span aria-hidden="true"> · </span><time datetime="2026-12-27">27 de dezembro, domingo</time></p>
+          <h4 id="title-02" lang="en">Into the <em>green</em></h4>
+          <p class="chapter-quote">“Um pedacinho de natureza para respirar e guardar.”</p>
+          <p>Domingo é um dia preguiçoso, e pra gente não vai ser diferente!! Uma manhã tranquilinha, almoço em família e, à tarde, uma ida ao Parque Arthur Thomas! Mais mato? Sim! Dessa vez, a ideia é ver as cachoeiras pelos trechos liberados e, quem sabe, encontrar uns macaquinhos pelo caminho!</p>
+          <p>Mais tarde, e se a gente se arriscar na cozinha, nós duas? Bota fé que fazemos um brownie ou um cookie nós mesmas?? Eu confio no nosso potencial!! E, junto disso, mais filmes e jogos. Podemos jogar mbl ou Roblox, mas não até muito tarde — a senhora vai brigar 😨</p>
+          <p class="moment-tags"><span>natureza</span><span>receitas a quatro mãos</span></p>
+        </div>
+        <figure class="chapter-art art--green"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-02.svg" alt="Ilustração de árvores, um riacho e um pequeno caminho na natureza." width="640" height="520" loading="lazy"><figcaption>um respiro entre as árvores <span>ilustração</span></figcaption></figure>
+      </article>
+      <article class="chapter content-width" id="chapter-03" aria-labelledby="title-03">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 03</span><span aria-hidden="true"> · </span><time datetime="2026-12-28">28 de dezembro, segunda-feira</time></p>
+          <h4 id="title-03" lang="en">Girls just wanna<br><em>have fun</em></h4>
+          <p class="chapter-quote">“Uma tarde inteira para nossas pequenas extravagâncias.”</p>
+          <p>E vai vir aí, finalmente, eu passando um dia no shopping com você! Tenha perna, pois vou te fazer conhecer aquele shopping todinho!! Podemos passear, comprar nossos biquínis, comprar coisinhas na Daiso ou só ficar de olho nos cacarecos!!</p>
+          <p>Não pode faltar também o cinema!! Quer ver Vingadores, se estiver em cartaz? Se não quiser, podemos ver outra coisa, é só me falar!! E, claro, hehe: ingressos na sala VIP por minha conta e muitas guloseimas da Americanas. Ah! O que acha de uma brincadeira? Podemos escolher um presente-surpresa uma para a outra!!</p>
+          <p class="marginal-note">Um mimo escolhido com carinho.</p>
+        </div>
+        <figure class="chapter-art art--blush"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-03.svg" alt="Ilustração de um frasco de perfume, um presente com laço e um ingresso de cinema sem sessão definida." width="640" height="520" loading="lazy"><figcaption>pequenas coisas, nossa companhia <span>ilustração</span></figcaption></figure>
+      </article>
+      <article class="chapter chapter--reverse content-width" id="chapter-04" aria-labelledby="title-04">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 04</span><span aria-hidden="true"> · </span><time datetime="2026-12-29">29 de dezembro, terça-feira</time></p>
+          <h4 id="title-04" lang="en">Art, coffee &<br><em>sweet memories</em></h4>
+          <p class="chapter-quote">“Entre histórias, arte e um pedacinho de bolo.”</p>
+          <p>Depois do almoço, vamos ter cultura, sim!! Sabia que o café faz parte da história de Londrina? Pois é, e por isso mesmo podemos visitar o Museu do Café ou o Museu Histórico, dependendo de qual estiver aberto ;p. Também quero te mostrar a catedral daqui de Londrina. Depois, podemos passear pelo centro, vendo as lojinhas baratas. Sabia que tem lojinha onde tudo é dez reais? E tem muita coisa legal!</p>
+          <p>Mais à tarde, vamos a uma cafeteria lindíssima: a Cake by Mili! Lá tem aquele bolo Matilda e tanta coisa gostosa que eu fico até tonta. Ou, se você quiser um café com achadinhos, tem um que fica na Casa Paranaguá. Os dois lugares são lindíssimos, mas a Cake by Mili parece mais moderna!</p>
+          <p>À noite, vamos fazer algo muito legal: oi, vose quer pintar desenhos comigo? Com canetas ou lápis, do nosso jeitinho!</p>
+        </div>
+        <figure class="chapter-art art--coffee"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-04.svg" alt="Ilustração de uma xícara de café, uma fatia de bolo, lápis e uma folha com um desenho." width="640" height="520" loading="lazy"><figcaption>café, arte e um pouco de nós <span>ilustração</span></figcaption></figure>
+      </article>
+      <article class="chapter content-width" id="chapter-05" aria-labelledby="title-05">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 05</span><span aria-hidden="true"> · </span><time datetime="2026-12-30">30 de dezembro, quarta-feira</time></p>
+          <h4 id="title-05" lang="en">La vie <em>en rose</em></h4>
+          <p class="chapter-quote">“Um dia tão doce quanto as lembranças que queremos guardar.”</p>
+          <p>Podemos almoçar fora neste dia, mas é nele que iremos provar os docinhos que até a Melissa queria comer! Como não tem Jae para nos levar a Paris, nossa parada vai ser na Sur l'Amour Patisserie. Vamos ficar batendo papo e, depois, seguir para o Lago Igapó! Seremos magras e, após dez milhões de calorias ingeridas, podemos fazer um passeio ao redor do lago! Vai ser para abrir o apetite para o grande rodízio de pizza que iremos enfrentar, e faço questão de te levar ao melhor de Londrina! Hehe.</p>
+          <p>À noite, nada melhor do que uma <span lang="en">Girls' Night</span>, com direito a skincare, doces e doramas!! O que acha de a gente montar um diário de viagem nosso???</p>
+          <p class="marginal-note">Um pedacinho de doçura para guardar.</p>
+        </div>
+        <figure class="chapter-art art--rose"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-05.svg" alt="Ilustração de uma paisagem imaginada à beira de um lago, com flores e um sol suave." width="640" height="520" loading="lazy"><figcaption>a vida fica mais bonita assim <span>ilustração</span></figcaption></figure>
+      </article>
+
+      <div class="retreat-divider"><img src="./assets/illustrations/rocaille-flourish.svg" width="400" height="82" alt="" aria-hidden="true" loading="lazy"><p class="handwritten">Um novo cenário. A mesma companhia.</p></div>
+      <div class="part-heading content-width"><span class="part-rule" aria-hidden="true"></span><h3 lang="en"><span>Part II</span>Our New Year's Retreat</h3><span class="part-rule" aria-hidden="true"></span></div>
+
+      <article class="chapter chapter--reverse content-width" id="chapter-06" aria-labelledby="title-06">
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapter 06</span><span aria-hidden="true"> · </span><time datetime="2026-12-31">31 de dezembro, quinta-feira</time></p>
+          <h4 id="title-06" lang="en">A night<br><em>to remember</em></h4>
+          <p class="chapter-quote">“Uma despedida bonita para tudo o que 2026 nos trouxe.”</p>
+          <p>Dia de ir para a chácara, e vai ser muito legal!! Vou levar alguns joguinhos pra gente, se possível. Acho que você vai gostar da minha prima! A gente se junta com os adolescentes, como se nós também fôssemos, e podemos jogar! Vamos aproveitar a piscina, sim, tá, ok?</p>
+          <p>Depois de encher a pança com a ceia, podemos jogar mais ou só ir passear. Quem sabe escrever cartinhas para as nossas versões do futuro!! Não acha <span lang="en">aesthetic</span>? Achei bem <span lang="en">cunt</span> performático.</p>
+          <p class="moment-tags"><span>um brinde a nós</span><span>cartas para o futuro</span></p>
+        </div>
+        <figure class="chapter-art art--night"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-06.svg" alt="Ilustração de estrelas e laços sobre duas taças de celebração e cartas para o futuro." width="640" height="520" loading="lazy"><figcaption>que venham os próximos sonhos <span>ilustração</span></figcaption></figure>
+      </article>
+      <article class="chapter content-width" id="chapter-07" aria-labelledby="title-07">
+        <span class="chapter-anchor" id="chapter-08" aria-hidden="true"></span>
+        <div class="chapter-copy">
+          <p class="chapter-meta"><span lang="en">Chapters 07 &amp; 08</span><span aria-hidden="true"> · </span><span class="chapter-date-range"><time datetime="2027-01-01">1</time> e <time datetime="2027-01-02">2 de janeiro</time>, sexta-feira e sábado</span></p>
+          <h4 id="title-07" lang="en">Until our<br><em>next adventure</em></h4>
+          <p class="chapter-quote">“Porque algumas memórias merecem durar para sempre.”</p>
+          <p>Para os próximos dias, mais do mesmo, mas não se preocupe em ficar entediada: com a minha família, nada nunca é tedioso! Ainda quero te levar pra nadar no rio à noite, se as condições estiverem seguras. É uma experiência muito legal, sério! Vamos tirar muitas fotos, brincar muito na piscina e comer como se calorias não existissem!</p>
+          <p>Todos os dias que passarmos juntas serão guardados com carinho, não somente na minha memória, mas no meu coração. E cada momento, por mais bobo que seja, será apreciado até o nosso “até breve”.</p>
+          <p class="marginal-note">Algumas histórias ficam com a gente.</p>
+        </div>
+        <figure class="chapter-art art--memories"><span class="paper-tape" aria-hidden="true"></span><img src="./assets/illustrations/chapter-08.svg" alt="Ilustração de um diário aberto com flores prensadas, fotografias vazias e uma caneta." width="640" height="520" loading="lazy"><figcaption>para lembrar de nós duas <span>ilustração</span></figcaption></figure>
+      </article>
+    </section>
+
+    <section class="little-adventures paper-section" aria-labelledby="adventures-title">
+      <div class="section-heading content-width"><p class="eyebrow">um desvio bonito pelo caminho</p><h2 id="adventures-title" lang="en">Little adventures</h2><p>Dois cantinhos que podem virar uma boa lembrança.</p></div>
+      <div class="postcards content-width">
+        <article class="postcard"><div class="postcard-heading"><span class="postcard-kicker" lang="en">a café among flowers</span><span class="postage" aria-hidden="true">✿<small>com carinho</small></span></div><h3>Garden Café</h3><p>Um café entre flores, dentro da floricultura Garden King. Uma opção a mais de cafeteria, caso você queira, se o tempo e o funcionamento permitirem.</p><span class="postcard-signature">flores & uma boa conversa</span></article>
+        <article class="postcard postcard--lavender"><div class="postcard-heading"><span class="postcard-kicker" lang="en">a little place to discover</span><span class="postage" aria-hidden="true">❦<small>para nós</small></span></div><h3>Casa Paranaguá</h3><p>Um cantinho de café e achadinhos para entrar na tarde de terça-feira, como alternativa a parte do passeio cultural, se estiver recebendo visitas.</p><span class="postcard-signature">um achado para chamar de nosso</span></article>
+      </div>
+    </section>
+
+    <section class="bucket-section paper-section" id="desejos" aria-labelledby="bucket-title">
+      <div class="section-heading content-width"><p class="eyebrow">as pequenas coisas são as maiores</p><h2 id="bucket-title" lang="en">Our little bucket list</h2><p>Pequenos momentos para guardar no coração.</p></div>
+      <div class="list-notebook content-width" data-checklist="bucket" data-storage-key="december2026.bucket.v1">
+        <img class="notebook-bow" src="./assets/illustrations/silk-bow.svg" width="240" height="150" alt="" aria-hidden="true" loading="lazy">
+        <div class="bucket-grid">
+          <fieldset><legend lang="en">Creative moments</legend><label><input type="checkbox" value="drawings"><span>Pintar desenhos com canetas ou lápis</span></label><label><input type="checkbox" value="future-letters"><span>Escrever cartinhas para o futuro</span></label><label><input type="checkbox" value="surprise-gifts"><span>Escolher presentes-surpresa uma para a outra</span></label><label><input type="checkbox" value="trip-journal"><span>Montar nosso diário de viagem</span></label><label><input type="checkbox" value="nature-photos"><span>Tirar muitas fotos juntinhas</span></label></fieldset>
+          <fieldset><legend lang="en">Cozy moments</legend><label><input type="checkbox" value="movie-marathon"><span>Maratona de filmes e doramas</span></label><label><input type="checkbox" value="outdoor-reading"><span>Leitura ao ar livre</span></label><label><input type="checkbox" value="brownie"><span>Preparar um brownie</span></label><label><input type="checkbox" value="self-care"><span>Noite de autocuidado</span></label><label><input type="checkbox" value="playlist"><span>Playlist da viagem</span></label></fieldset>
+          <fieldset><legend lang="en">Little adventures</legend><label><input type="checkbox" value="picnic"><span>Piquenique</span></label><label><input type="checkbox" value="stars"><span>Observar as estrelas</span></label><label><input type="checkbox" value="sunrise-sunset"><span>Assistir ao nascer ou pôr do sol</span></label><label><input type="checkbox" value="board-games"><span>Jogos, mbl e Roblox</span></label><label><input type="checkbox" value="dessert"><span>Preparar uma sobremesa</span></label></fieldset>
+          <fieldset><legend lang="en">New year traditions</legend><label><input type="checkbox" value="new-year-celebration"><span>Celebrar a virada em família</span></label><label><input type="checkbox" value="vision-board"><span>Vision Board 2027</span></label><label><input type="checkbox" value="year-review"><span>Retrospectiva de 2026</span></label><label><input type="checkbox" value="dreams"><span>Lista de sonhos juntas</span></label><label><input type="checkbox" value="future-video"><span>Vídeo para o próximo Ano-Novo</span></label></fieldset>
+        </div>
+        <div class="list-footer"><p class="storage-note" data-storage-note hidden>As marcações ficam só neste navegador.</p><button class="text-button reset-button" data-reset hidden>Limpar marcações<span class="sr-only"> da lista de pequenos momentos</span></button></div>
+        <p class="sr-only" data-list-status role="status"></p>
+      </div>
+    </section>
+
+    <section class="packing-section paper-section" id="mala" aria-labelledby="packing-title">
+      <div class="packing-spread content-width">
+        <div class="packing-intro"><p class="eyebrow">um pouquinho de tudo, e de você</p><h2 id="packing-title" lang="en">Packing <em>list</em></h2><p>Na mala, o que faz os dias mais gostosos.<br>No coração, espaço para o que vem.</p><img src="./assets/illustrations/suitcase.svg" alt="Ilustração de uma mala antiga com flores e uma pequena etiqueta em forma de coração." width="480" height="380" loading="lazy"><p class="handwritten">E aquela vontade de estar juntas.</p></div>
+        <div class="packing-paper" data-checklist="packing" data-storage-key="december2026.packing.v1"><fieldset><legend class="sr-only">Coisinhas para levar</legend><label><input type="checkbox" value="clothes"><span>Roupas leves e confortáveis</span></label><label><input type="checkbox" value="shoes"><span>Tênis</span></label><label><input type="checkbox" value="new-year-outfit"><span>Look de Ano-Novo</span></label><label><input type="checkbox" value="pajamas"><span>Pijama</span></label><label><input type="checkbox" value="swimwear"><span>Roupa de banho</span></label><label><input type="checkbox" value="sun-protection"><span>Protetor solar e repelente</span></label><label><input type="checkbox" value="toiletries"><span>Itens de higiene e skincare</span></label><label><input type="checkbox" value="charger"><span>Carregador</span></label><label><input type="checkbox" value="water-bottle"><span>Garrafinha de água</span></label><label><input type="checkbox" value="books-games"><span>Livro e jogos</span></label></fieldset><div class="list-footer"><p class="storage-note" data-storage-note hidden>As marcações ficam só neste navegador.</p><button class="text-button reset-button" data-reset hidden>Limpar marcações<span class="sr-only"> da mala</span></button></div><p class="sr-only" data-list-status role="status"></p></div>
+      </div>
+    </section>
+
+    <section class="album-section paper-section" id="album" aria-labelledby="album-title">
+      <div class="section-heading content-width"><p class="eyebrow">estas páginas vão ganhar vida</p><h2 id="album-title" lang="en">Making memories</h2><p>Um lugar para os instantes que a gente vai querer reviver.</p><p class="album-note" id="album-note">Oito espaços à espera das nossas fotografias.</p></div>
+      <!-- Para fotos permanentes, substitua o placeholder por um img local. Veja README.md. -->
+      <div class="album-grid content-width">
+        <figure class="memory" data-memory="01"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 01</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">❀</span><p>uma lembrança<br>mora aqui</p></div><img data-preview alt="Foto escolhida para nosso primeiro dia" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 1"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 1</span></button></div></div><figcaption>Nosso primeiro dia<span>26 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="02"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 02</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">❦</span><p>um pedacinho<br>do nosso verde</p></div><img data-preview alt="Foto escolhida para nossa tarde entre o verde" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 2"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 2</span></button></div></div><figcaption>Um respiro juntas<span>27 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="03"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 03</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">♡</span><p>nossos pequenos<br>achadinhos</p></div><img data-preview alt="Foto escolhida para nosso dia de pequenas extravagâncias" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 3"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 3</span></button></div></div><figcaption>O riso mais bonito<span>28 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="04"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 04</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">✾</span><p>entre arte<br>e doçura</p></div><img data-preview alt="Foto escolhida para nossa tarde de arte e café" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 4"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 4</span></button></div></div><figcaption>Entre flores e doces<span>29 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="05"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 05</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">❀</span><p>um dia<br>cor-de-rosa</p></div><img data-preview alt="Foto escolhida para nosso dia cor-de-rosa" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 5"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 5</span></button></div></div><figcaption>La vie en rose<span>30 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="06"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 06</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">✧</span><p>um brinde<br>ao que vem</p></div><img data-preview alt="Foto escolhida para nossa celebração de Ano-Novo" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 6"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 6</span></button></div></div><figcaption>Um novo ano juntas<span>31 de dezembro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="07"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 07</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">❦</span><p>calma, sol<br>e companhia</p></div><img data-preview alt="Foto escolhida para nosso primeiro dia do ano" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 7"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 7</span></button></div></div><figcaption>O nosso recomeço<span>1 de janeiro</span></figcaption><p class="photo-status" role="status"></p></figure>
+        <figure class="memory" data-memory="08"><div class="memory-frame"><div class="memory-window"><span class="memory-chapter" lang="en">Chapter 08</span><div class="memory-placeholder" data-placeholder><span aria-hidden="true">♡</span><p>para levar<br>no coração</p></div><img data-preview alt="Foto escolhida para as memórias da nossa próxima aventura" width="480" height="520" hidden></div><div class="memory-controls" hidden><label class="photo-picker"><input class="sr-only" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Escolher foto para o capítulo 8"><span data-picker-text>Escolher foto</span></label><button class="remove-photo text-button" hidden>Remover<span class="sr-only"> foto do capítulo 8</span></button></div></div><figcaption>Até a próxima aventura<span>2 de janeiro</span></figcaption><p class="photo-status" role="status"></p></figure>
+      </div>
+      <noscript><p class="content-width small-copy no-script-note">O diário e as listas continuam disponíveis. Para guardar marcações neste navegador e experimentar fotos no álbum, ative o JavaScript.</p></noscript>
+    </section>
+    </div>
+  </main>
+
+  <footer class="closing">
+    <img src="./assets/illustrations/rocaille-flourish.svg" width="400" height="82" alt="" aria-hidden="true" loading="lazy">
+    <p class="eyebrow">algumas páginas nunca terminam</p>
+    <h2 lang="en">Until our next <em>adventure</em></h2>
+    <p class="closing-quote" lang="en">The best part of this trip<br>is sharing it with you. ♡</p>
+    <a class="text-button" href="#capa">Voltar à capa</a>
+    <p class="colophon">A DECEMBER TO REMEMBER <span aria-hidden="true">·</span> FEITO COM CARINHO</p>
+  </footer>
+
+  <dialog class="reset-dialog" id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description"><form method="dialog"><span class="dialog-heart" aria-hidden="true">♡</span><h2 id="reset-title">Começar de novo?</h2><p id="reset-description">Quer limpar as marcações desta lista?</p><div class="dialog-actions"><button class="button button--outline" value="cancel" autofocus>Manter marcações</button><button class="button" value="confirm">Sim, limpar</button></div></form></dialog>
+</body>
+</html>
